@@ -1,0 +1,11 @@
+# Core backtesting and analysis
+prosperity3bt          # jmerle's backtester — pip install prosperity3bt
+numpy
+pandas
+scipy
+matplotlib
+jupyter
+notebook
+
+# Optional: parameter optimization
+tqdm
