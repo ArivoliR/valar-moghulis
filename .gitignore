@@ -2,3 +2,7 @@ logs/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Visualizer
+visualizer/node_modules/
+visualizer/dist/

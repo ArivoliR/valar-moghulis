@@ -43,7 +43,7 @@ def main() -> None:
     result = subprocess.run(cmd)
     if result.returncode == 0:
         print(f"\nLog written to: {out_path}")
-        print("Open in visualizer: https://jmerle.github.io/imc-prosperity-3-visualizer/")
+        print("Open in visualizer: cd visualizer && pnpm dev  →  http://localhost:5173")
 
 
 if __name__ == "__main__":

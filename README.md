@@ -3,14 +3,26 @@
 ## Quick start
 
 ```bash
+# 1. Clone (include the visualizer submodule — only needed once)
+git clone --recurse-submodules https://github.com/ArivoliR/valar-moghulis.git
+cd valar-moghulis
+
+# 2. Python deps
 pip install -r requirements.txt
 
-# Run a backtest (once round data is available via prosperity3bt)
-python backtesting/run_backtest.py --round 1 --day -2
+# 3. Visualizer (one-time setup)
+cd visualizer && pnpm install && cd ..
 
-# Open the log in the visualizer
-# https://jmerle.github.io/imc-prosperity-3-visualizer/
+# 4. Run a backtest (once round data is available via prosperity3bt)
+python backtesting/run_backtest.py --round 1 --day -2
+# log is saved to logs/r1d-2.log
+
+# 5. Open the visualizer, drag and drop the log file
+cd visualizer && pnpm dev
+# → http://localhost:5173
 ```
+
+> After the initial clone, `git pull` is all you need — no special flags.
 
 ## Repo structure
 
@@ -72,7 +84,7 @@ Each strategy implements `save()` / `load()`. Keep rolling windows short and use
 | Resource | Link |
 |---|---|
 | Official wiki | https://imc-prosperity.notion.site/prosperity-4-wiki |
-| Visualizer | https://jmerle.github.io/imc-prosperity-3-visualizer/ |
+| Visualizer | `cd visualizer && pnpm install && pnpm dev` → http://localhost:5173 |
 | Backtester (PyPI) | `pip install prosperity3bt` |
 | Fundamentals PDF | https://github.com/youalreadycan/prosperity-fundamentals |
 | jmerle P3 repo (25th) | https://github.com/jmerle/imc-prosperity-3 |
